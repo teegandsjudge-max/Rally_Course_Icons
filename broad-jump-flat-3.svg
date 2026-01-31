@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="boardShade" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f2f2f2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- BROAD JUMP BOARDS (front to back) -->
+  <!-- Board 1 (front / nearest) -->
+  <path d="M260 520 H940 L900 565 H300 Z"
+        fill="url(#boardShade)" stroke="#1b1b1b" stroke-width="3"/>
+
+  <!-- Board 2 (middle) -->
+  <path d="M310 455 H890 L860 495 H340 Z"
+        fill="url(#boardShade)" stroke="#1b1b1b" stroke-width="3"/>
+
+  <!-- Board 3 (back / farthest) -->
+  <path d="M360 395 H840 L820 425 H380 Z"
+        fill="url(#boardShade)" stroke="#1b1b1b" stroke-width="3"/>
+
+  <!-- Simple subtle supports -->
+  <g opacity="0.6" fill="#d9dee6" stroke="#1b1b1b" stroke-width="2">
+    <!-- front board -->
+    <path d="M320 565 l-24 0 l12-22 z"/>
+    <path d="M880 565 l24 0 l-12-22 z"/>
+
+    <!-- middle board -->
+    <path d="M360 495 l-20 0 l10-18 z"/>
+    <path d="M840 495 l20 0 l-10-18 z"/>
+
+    <!-- back board -->
+    <path d="M395 425 l-16 0 l8-14 z"/>
+    <path d="M805 425 l16 0 l-8-14 z"/>
+  </g>
+</svg>

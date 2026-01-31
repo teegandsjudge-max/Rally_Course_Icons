@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- Outer ring -->
+  <circle cx="150" cy="150" r="120" fill="#ffffff" stroke="#1b1b1b" stroke-width="10"/>
+  <!-- Inner ring -->
+  <circle cx="150" cy="150" r="86" fill="none" stroke="#d9d9d9" stroke-width="8"/>
+  <!-- Center dot -->
+  <circle cx="150" cy="150" r="10" fill="#1b1b1b"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 220">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d7a56a"/>
+      <stop offset="1" stop-color="#b57a3b"/>
+    </linearGradient>
+
+    <linearGradient id="shadow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity="0.14"/>
+      <stop offset="0.5" stop-color="#000" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+
+  <!-- subtle ground shadow -->
+  <ellipse cx="250" cy="175" rx="170" ry="22" fill="#000" opacity="0.10"/>
+
+  <!-- Left bell -->
+  <g>
+    <rect x="70" y="55" width="90" height="110" rx="18"
+          fill="url(#wood)" stroke="#2b2b2b" stroke-width="6"/>
+    <!-- inner face highlight -->
+    <rect x="92" y="73" width="46" height="74" rx="12"
+          fill="#ffffff" opacity="0.18"/>
+  </g>
+
+  <!-- Right bell -->
+  <g>
+    <rect x="340" y="55" width="90" height="110" rx="18"
+          fill="url(#wood)" stroke="#2b2b2b" stroke-width="6"/>
+    <!-- inner face highlight -->
+    <rect x="362" y="73" width="46" height="74" rx="12"
+          fill="#ffffff" opacity="0.18"/>
+  </g>
+
+  <!-- Handle -->
+  <g>
+    <!-- handle body -->
+    <rect x="155" y="92" width="190" height="36" rx="18"
+          fill="url(#wood)" stroke="#2b2b2b" stroke-width="6"/>
+    <!-- subtle handle shadow band -->
+    <rect x="165" y="110" width="170" height="10" rx="5"
+          fill="url(#shadow)"/>
+  </g>
+</svg>
