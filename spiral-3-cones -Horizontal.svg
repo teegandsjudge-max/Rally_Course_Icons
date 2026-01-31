@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900"
+     height="300"
+     viewBox="0 0 900 300"
+     role="img"
+     aria-label="Three cones evenly spaced with center gap">
+
+  <!-- Left cone -->
+  <image href="reshot-icon-traffic-cone-8CRH5WVN9S.svg"
+         x="0"
+         y="22"
+         width="256"
+         height="256" />
+
+  <!-- Middle cone (centered, with equal gap either side) -->
+  <image href="reshot-icon-traffic-cone-8CRH5WVN9S.svg"
+         x="322"
+         y="22"
+         width="256"
+         height="256" />
+
+  <!-- Right cone -->
+  <image href="reshot-icon-traffic-cone-8CRH5WVN9S.svg"
+         x="644"
+         y="22"
+         width="256"
+         height="256" />
+
+</svg>
